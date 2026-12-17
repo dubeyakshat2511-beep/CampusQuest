@@ -1,3 +1,4 @@
+﻿@import './styles/retro-states.css';
 /* Keep NES resets below Tailwind's base styles and our component layer. */
 @layer theme, nes, base, components, utilities;
 
@@ -226,3 +227,4 @@
     }
   }
 }
+
